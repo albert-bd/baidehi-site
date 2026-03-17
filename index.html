@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>For Baidehi ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Music -->
+  <audio id="music" loop>
+    <source src="./music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Fullscreen background -->
+  <img src="bg.png" class="bg-image" />
+
+  <!-- PAGE 1 -->
+  <div id="page1" class="page active">
+    <div class="box">
+      <h1>Welcome Baidehi Maam ❤️</h1>
+      <p>This is a short presentation to show how much I adore you.</p>
+      <button onclick="startSite()">Start</button>
+    </div>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div id="page2" class="page">
+    <div class="box">
+      <p id="sentenceText"></p>
+    </div>
+    <button id="msgBtn" onclick="nextSentence()">Next Message</button>
+    <button id="pageBtn" onclick="showPage(3)" style="display:none;">Next Page</button>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div id="page3" class="page">
+    <h2>Some Questions ❤️</h2>
+
+    <div class="qa" onclick="toggle(this)">
+      Do you know how happy you make me?
+      <div class="answer">More than I can explain in words.</div>
+    </div>
+
+    <div class="qa" onclick="toggle(this)">
+      Do you know what my favourite part of the day is?
+      <div class="answer">Talking to you.</div>
+    </div>
+
+    <div class="qa" onclick="toggle(this)">
+      What is one thing I will never regret?
+      <div class="answer">Meeting you.</div>
+    </div>
+
+    <div class="qa" onclick="toggle(this)">
+      What is something I want to keep forever?
+      <div class="answer">Us.</div>
+    </div>
+
+    <div class="qa" onclick="toggle(this)">
+      What do you think you are to me?
+      <div class="answer">My princess ❤️</div>
+    </div>
+
+    <button onclick="showPage(4)">Next Page</button>
+  </div>
+
+  <!-- PAGE 4 -->
+  <div id="page4" class="page">
+    <h2>What do you feel about me ❤️</h2>
+
+    <form id="messageForm" action="https://formspree.io/f/mreyyvoy" method="POST" target="_blank">
+      <textarea name="message" placeholder="Type here..." required></textarea>
+      <br>
+      <button type="submit">Send</button>
+    </form>
+
+    <h2 id="finalMessage"></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

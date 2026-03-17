@@ -1,0 +1,138 @@
+@font-face {
+  font-family: aqub;
+  src: url("aqub.ttf");
+}
+
+/* Apply Aqub globally to everything */
+*,
+*::before,
+*::after {
+  font-family: aqub !important;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: white;
+  text-align: center;
+  text-shadow: 0 0 15px black;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: relative;
+}
+
+/* Fullscreen background */
+.bg-image {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  object-fit: contain;        /* ensures full image visible */
+  object-position: center;
+}
+
+/* Page layout */
+.page {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.active {
+  display: flex;
+}
+
+/* Message box */
+.box {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 90%;
+  word-wrap: break-word;
+}
+
+/* Buttons */
+button {
+  font-family: aqub !important;
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background: pink;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* Q/A */
+.qa {
+  font-family: aqub !important;
+  background: rgba(0, 0, 0, 0.6);
+  margin: 12px auto;
+  width: 90%;
+  max-width: 500px;
+  padding: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.answer {
+  font-family: aqub !important;
+  display: none;
+  margin-top: 10px;
+  color: pink;
+}
+
+/* Headings and paragraphs */
+h1, h2, p {
+  font-family: aqub !important;
+}
+
+/* Textarea & form */
+textarea, form {
+  font-family: aqub !important;
+  width: 90%;
+  max-width: 400px;
+  height: 100px;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Hearts */
+.heart {
+  font-family: aqub !important;
+  position: fixed;
+  bottom: -20px;
+  color: pink;
+  font-size: 24px;
+  animation: floatUp 4s linear forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+
+/* Mobile tweaks */
+@media (max-width: 768px) {
+  .box { padding: 20px; }
+  button { font-size: 16px; padding: 10px 20px; }
+  .qa { padding: 14px; }
+  textarea { height: 80px; }
+}
